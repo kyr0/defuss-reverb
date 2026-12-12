@@ -1,0 +1,96 @@
+{
+  "name": "defuss-reverb",
+  "version": "0.1.0",
+  "description": "Algorithmic stereo reverbs that run in your browser: written in C++, compiled to WebAssembly and optimized using SIMD. Supports MIDI, live rendering, offline rendering, uses AudioWorklet and comes with a defuss UI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Aron Homberg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kyr0/defuss-reverb.git"
+  },
+  "homepage": "https://github.com/kyr0/defuss-reverb",
+  "packageManager": "bun@1.4.3",
+  "files": [
+    "dist",
+    "wasm",
+    "presets",
+    "demo/defuss-reverb.html",
+    "src",
+    "scripts",
+    "tests",
+    "licenses",
+    "docs/*.md",
+    "docs/benchmark.json",
+    "docs/browser-verification.json",
+    "docs/decay-measurements.json",
+    "docs/editor.png",
+    "tsconfig.json",
+    "bun.lock",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "Makefile",
+    "mise.toml"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./effects/reverb": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ui": {
+      "types": "./dist/ui/index.d.ts",
+      "import": "./dist/ui/index.js"
+    },
+    "./ui/effects/reverb": {
+      "types": "./dist/ui/effects/reverb.d.ts",
+      "import": "./dist/ui/effects/reverb.js"
+    },
+    "./ui/style.css": "./dist/ui/style.css",
+    "./worklet": "./dist/worklet.js",
+    "./presets": "./presets/factory-v1.json",
+    "./wasm/*": "./wasm/*",
+    "./graph": {
+      "types": "./dist/graph.d.ts",
+      "import": "./dist/graph.js"
+    },
+    "./render-worker": "./dist/render-worker.js"
+  },
+  "peerDependencies": {
+    "defuss-audio-processors": "^0.1.1"
+  },
+  "dependencies": {
+    "defuss": "3.4.9",
+    "defuss-morph": "0.3.1",
+    "defuss-query": "0.2.1",
+    "defuss-shadcn": "0.10.2",
+    "ringbuf.js": "0.4.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.1",
+    "@fontsource-variable/instrument-sans": "5.3.1",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "defuss-audio-processors": "0.1.1",
+    "esbuild": "0.27.4",
+    "oxlint": "1.97.0",
+    "shiki": "^4.6.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:wasm": "python3 scripts/wasm.py",
+    "docs": "node scripts/docs.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --deny-warnings",
+    "test": "node --test tests/*.test.mjs",
+    "bench": "node tests/bench.mjs",
+    "demo": "node scripts/serve.mjs",
+    "test:browser": "python3 tests/browser.py",
+    "test:native": "sh scripts/check-native.sh",
+    "test:pack": "node scripts/check-pack.mjs"
+  }
+}

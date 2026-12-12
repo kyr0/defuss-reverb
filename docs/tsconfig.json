@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "declaration": false,
+    "rootDir": "..",
+    "paths": {
+      "defuss-reverb/ui": ["../src/ui/index.tsx"],
+      "defuss-reverb/graph": ["../src/graph.ts"],
+      "#reverb/dist/*": ["../src/*"]
+    }
+  },
+  "include": ["src", "../src/ui/shadcn.d.ts"]
+}

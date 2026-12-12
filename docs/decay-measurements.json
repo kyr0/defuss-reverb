@@ -1,0 +1,1346 @@
+{
+  "rate": 48000,
+  "method": "stereo octave-band Schroeder T30 (-5 to -35 dB), seconds; 0.5 impulse; freeze off; 100% wet",
+  "programs": [
+    {
+      "id": "909-clap",
+      "mode": "classic-plate",
+      "targetSeconds": 1.4,
+      "peak": 0.02044,
+      "octaves": {
+        "125": {
+          "seconds": 1.1757,
+          "r2": 0.99522
+        },
+        "1000": {
+          "seconds": 1.4,
+          "r2": 0.99982
+        },
+        "8000": {
+          "seconds": 0.9732,
+          "r2": 0.99344
+        }
+      }
+    },
+    {
+      "id": "eurodance-snare",
+      "mode": "classic-plate",
+      "targetSeconds": 1.65,
+      "peak": 0.0203,
+      "octaves": {
+        "125": {
+          "seconds": 1.4683,
+          "r2": 0.99451
+        },
+        "1000": {
+          "seconds": 1.65,
+          "r2": 0.99936
+        },
+        "8000": {
+          "seconds": 1.3317,
+          "r2": 0.99961
+        }
+      }
+    },
+    {
+      "id": "offbeat-hat-plate",
+      "mode": "classic-plate",
+      "targetSeconds": 0.46,
+      "peak": 0.01779,
+      "octaves": {
+        "125": {
+          "seconds": 0.4332,
+          "r2": 0.98163
+        },
+        "1000": {
+          "seconds": 0.4601,
+          "r2": 0.99725
+        },
+        "8000": {
+          "seconds": 0.3614,
+          "r2": 0.99958
+        }
+      }
+    },
+    {
+      "id": "silver-arp-plate",
+      "mode": "classic-plate",
+      "targetSeconds": 2.05,
+      "peak": 0.01988,
+      "octaves": {
+        "125": {
+          "seconds": 1.9508,
+          "r2": 0.99554
+        },
+        "1000": {
+          "seconds": 2.05,
+          "r2": 0.99899
+        },
+        "8000": {
+          "seconds": 1.687,
+          "r2": 0.99986
+        }
+      }
+    },
+    {
+      "id": "close-vocal-plate",
+      "mode": "classic-plate",
+      "targetSeconds": 1.15,
+      "peak": 0.018,
+      "octaves": {
+        "125": {
+          "seconds": 0.9202,
+          "r2": 0.99447
+        },
+        "1000": {
+          "seconds": 1.15,
+          "r2": 0.99956
+        },
+        "8000": {
+          "seconds": 0.6959,
+          "r2": 0.99167
+        }
+      }
+    },
+    {
+      "id": "euphoric-lead",
+      "mode": "smooth-plate",
+      "targetSeconds": 3.2,
+      "peak": 0.00743,
+      "octaves": {
+        "125": {
+          "seconds": 3.0143,
+          "r2": 0.99828
+        },
+        "1000": {
+          "seconds": 3.2,
+          "r2": 0.99976
+        },
+        "8000": {
+          "seconds": 2.1662,
+          "r2": 0.99993
+        }
+      }
+    },
+    {
+      "id": "vocal-dream",
+      "mode": "smooth-plate",
+      "targetSeconds": 2.5,
+      "peak": 0.00812,
+      "octaves": {
+        "125": {
+          "seconds": 2.3066,
+          "r2": 0.9984
+        },
+        "1000": {
+          "seconds": 2.5,
+          "r2": 0.99958
+        },
+        "8000": {
+          "seconds": 1.8705,
+          "r2": 0.99995
+        }
+      }
+    },
+    {
+      "id": "silk-pad-veil",
+      "mode": "smooth-plate",
+      "targetSeconds": 4.6,
+      "peak": 0.0072,
+      "octaves": {
+        "125": {
+          "seconds": 4.3083,
+          "r2": 0.99897
+        },
+        "1000": {
+          "seconds": 4.6,
+          "r2": 0.99991
+        },
+        "8000": {
+          "seconds": 3.0198,
+          "r2": 0.99995
+        }
+      }
+    },
+    {
+      "id": "piano-afterglow",
+      "mode": "smooth-plate",
+      "targetSeconds": 2.9,
+      "peak": 0.00712,
+      "octaves": {
+        "125": {
+          "seconds": 2.6892,
+          "r2": 0.99892
+        },
+        "1000": {
+          "seconds": 2.9,
+          "r2": 0.99968
+        },
+        "8000": {
+          "seconds": 1.7066,
+          "r2": 0.99981
+        }
+      }
+    },
+    {
+      "id": "air-between-arps",
+      "mode": "smooth-plate",
+      "targetSeconds": 1.85,
+      "peak": 0.00791,
+      "octaves": {
+        "125": {
+          "seconds": 1.779,
+          "r2": 0.9961
+        },
+        "1000": {
+          "seconds": 1.85,
+          "r2": 0.9994
+        },
+        "8000": {
+          "seconds": 1.3133,
+          "r2": 0.99939
+        }
+      }
+    },
+    {
+      "id": "classic-1999-trance",
+      "mode": "vintage-plate",
+      "targetSeconds": 2.8,
+      "peak": 0.01326,
+      "octaves": {
+        "125": {
+          "seconds": 2.5358,
+          "r2": 0.9976
+        },
+        "1000": {
+          "seconds": 2.8,
+          "r2": 0.99966
+        },
+        "8000": {
+          "seconds": 1.5353,
+          "r2": 0.99838
+        }
+      }
+    },
+    {
+      "id": "warehouse-metal",
+      "mode": "vintage-plate",
+      "targetSeconds": 1.65,
+      "peak": 0.01129,
+      "octaves": {
+        "125": {
+          "seconds": 1.4702,
+          "r2": 0.99487
+        },
+        "1000": {
+          "seconds": 1.65,
+          "r2": 0.99937
+        },
+        "8000": {
+          "seconds": 0.8967,
+          "r2": 0.9774
+        }
+      }
+    },
+    {
+      "id": "dark-tape-piano",
+      "mode": "vintage-plate",
+      "targetSeconds": 2.35,
+      "peak": 0.01058,
+      "octaves": {
+        "125": {
+          "seconds": 2.1499,
+          "r2": 0.99571
+        },
+        "1000": {
+          "seconds": 2.35,
+          "r2": 0.99938
+        },
+        "8000": {
+          "seconds": 1.1433,
+          "r2": 0.98724
+        }
+      }
+    },
+    {
+      "id": "dusty-mono-plate",
+      "mode": "vintage-plate",
+      "targetSeconds": 0.95,
+      "peak": 0.00673,
+      "octaves": {
+        "125": {
+          "seconds": 0.8419,
+          "r2": 0.96313
+        },
+        "1000": {
+          "seconds": 0.95,
+          "r2": 0.99837
+        },
+        "8000": {
+          "seconds": 0.4725,
+          "r2": 0.99979
+        }
+      }
+    },
+    {
+      "id": "amber-vocal-throw",
+      "mode": "vintage-plate",
+      "targetSeconds": 3.8,
+      "peak": 0.01335,
+      "octaves": {
+        "125": {
+          "seconds": 3.5084,
+          "r2": 0.9982
+        },
+        "1000": {
+          "seconds": 3.8,
+          "r2": 0.99979
+        },
+        "8000": {
+          "seconds": 2.1366,
+          "r2": 0.99973
+        }
+      }
+    },
+    {
+      "id": "acid-space",
+      "mode": "concert-hall",
+      "targetSeconds": 2.2,
+      "peak": 0.01522,
+      "octaves": {
+        "125": {
+          "seconds": 1.985,
+          "r2": 0.99787
+        },
+        "1000": {
+          "seconds": 2.2,
+          "r2": 0.99981
+        },
+        "8000": {
+          "seconds": 1.5583,
+          "r2": 0.99993
+        }
+      }
+    },
+    {
+      "id": "jv-string-hall",
+      "mode": "concert-hall",
+      "targetSeconds": 3.7,
+      "peak": 0.0089,
+      "octaves": {
+        "125": {
+          "seconds": 3.3619,
+          "r2": 0.9993
+        },
+        "1000": {
+          "seconds": 3.7,
+          "r2": 0.99991
+        },
+        "8000": {
+          "seconds": 2.596,
+          "r2": 0.99998
+        }
+      }
+    },
+    {
+      "id": "grand-piano-stage",
+      "mode": "concert-hall",
+      "targetSeconds": 2.45,
+      "peak": 0.01714,
+      "octaves": {
+        "125": {
+          "seconds": 2.2812,
+          "r2": 0.99901
+        },
+        "1000": {
+          "seconds": 2.45,
+          "r2": 0.99974
+        },
+        "8000": {
+          "seconds": 1.626,
+          "r2": 0.99991
+        }
+      }
+    },
+    {
+      "id": "orchestral-lift",
+      "mode": "concert-hall",
+      "targetSeconds": 4.8,
+      "peak": 0.00846,
+      "octaves": {
+        "125": {
+          "seconds": 4.3405,
+          "r2": 0.99959
+        },
+        "1000": {
+          "seconds": 4.8,
+          "r2": 0.99995
+        },
+        "8000": {
+          "seconds": 3.3555,
+          "r2": 0.99993
+        }
+      }
+    },
+    {
+      "id": "mainstage-stab",
+      "mode": "concert-hall",
+      "targetSeconds": 1.55,
+      "peak": 0.01795,
+      "octaves": {
+        "125": {
+          "seconds": 1.4824,
+          "r2": 0.99826
+        },
+        "1000": {
+          "seconds": 1.55,
+          "r2": 0.99983
+        },
+        "8000": {
+          "seconds": 1.1283,
+          "r2": 0.99993
+        }
+      }
+    },
+    {
+      "id": "supersaw-cathedral",
+      "mode": "random-hall",
+      "targetSeconds": 5.5,
+      "peak": 0.01761,
+      "octaves": {
+        "125": {
+          "seconds": 5.1541,
+          "r2": 0.99923
+        },
+        "1000": {
+          "seconds": 5.5,
+          "r2": 0.9999
+        },
+        "8000": {
+          "seconds": 3.9075,
+          "r2": 0.99997
+        }
+      }
+    },
+    {
+      "id": "aurora-pad-drift",
+      "mode": "random-hall",
+      "targetSeconds": 7.2,
+      "peak": 0.01751,
+      "octaves": {
+        "125": {
+          "seconds": 6.5438,
+          "r2": 0.99948
+        },
+        "1000": {
+          "seconds": 7.2,
+          "r2": 0.99983
+        },
+        "8000": {
+          "seconds": 5.0108,
+          "r2": 0.99995
+        }
+      }
+    },
+    {
+      "id": "starlit-arpeggio",
+      "mode": "random-hall",
+      "targetSeconds": 3.15,
+      "peak": 0.01717,
+      "octaves": {
+        "125": {
+          "seconds": 2.894,
+          "r2": 0.99852
+        },
+        "1000": {
+          "seconds": 3.15,
+          "r2": 0.99985
+        },
+        "8000": {
+          "seconds": 2.2432,
+          "r2": 0.99992
+        }
+      }
+    },
+    {
+      "id": "vocal-horizon",
+      "mode": "random-hall",
+      "targetSeconds": 4.3,
+      "peak": 0.01494,
+      "octaves": {
+        "125": {
+          "seconds": 3.908,
+          "r2": 0.99931
+        },
+        "1000": {
+          "seconds": 4.3,
+          "r2": 0.9998
+        },
+        "8000": {
+          "seconds": 3.0412,
+          "r2": 0.99994
+        }
+      }
+    },
+    {
+      "id": "rolling-acid-hall",
+      "mode": "random-hall",
+      "targetSeconds": 2.7,
+      "peak": 0.01636,
+      "octaves": {
+        "125": {
+          "seconds": 2.5122,
+          "r2": 0.99873
+        },
+        "1000": {
+          "seconds": 2.7,
+          "r2": 0.99974
+        },
+        "8000": {
+          "seconds": 1.9303,
+          "r2": 0.99989
+        }
+      }
+    },
+    {
+      "id": "drum-glue-chamber",
+      "mode": "chamber",
+      "targetSeconds": 0.68,
+      "peak": 0.01925,
+      "octaves": {
+        "125": {
+          "seconds": 0.5164,
+          "r2": 0.99064
+        },
+        "1000": {
+          "seconds": 0.68,
+          "r2": 0.99796
+        },
+        "8000": {
+          "seconds": 0.4723,
+          "r2": 0.99966
+        }
+      }
+    },
+    {
+      "id": "stone-vocal-chamber",
+      "mode": "chamber",
+      "targetSeconds": 1.35,
+      "peak": 0.02436,
+      "octaves": {
+        "125": {
+          "seconds": 1.1677,
+          "r2": 0.99755
+        },
+        "1000": {
+          "seconds": 1.35,
+          "r2": 0.99963
+        },
+        "8000": {
+          "seconds": 0.7486,
+          "r2": 0.99959
+        }
+      }
+    },
+    {
+      "id": "pizzicato-chamber",
+      "mode": "chamber",
+      "targetSeconds": 1.08,
+      "peak": 0.02944,
+      "octaves": {
+        "125": {
+          "seconds": 0.8442,
+          "r2": 0.99727
+        },
+        "1000": {
+          "seconds": 1.08,
+          "r2": 0.9996
+        },
+        "8000": {
+          "seconds": 0.7631,
+          "r2": 0.99987
+        }
+      }
+    },
+    {
+      "id": "analog-perc-chamber",
+      "mode": "chamber",
+      "targetSeconds": 0.92,
+      "peak": 0.02571,
+      "octaves": {
+        "125": {
+          "seconds": 0.4677,
+          "r2": 0.99741
+        },
+        "1000": {
+          "seconds": 0.92,
+          "r2": 0.9994
+        },
+        "8000": {
+          "seconds": 0.6862,
+          "r2": 0.99982
+        }
+      }
+    },
+    {
+      "id": "choir-chamber",
+      "mode": "chamber",
+      "targetSeconds": 1.95,
+      "peak": 0.01426,
+      "octaves": {
+        "125": {
+          "seconds": 1.5469,
+          "r2": 0.99521
+        },
+        "1000": {
+          "seconds": 1.95,
+          "r2": 0.9998
+        },
+        "8000": {
+          "seconds": 1.3474,
+          "r2": 0.99977
+        }
+      }
+    },
+    {
+      "id": "909-hat-room",
+      "mode": "room",
+      "targetSeconds": 0.31,
+      "peak": 0.05526,
+      "octaves": {
+        "125": {
+          "seconds": 0.3299,
+          "r2": 0.9651
+        },
+        "1000": {
+          "seconds": 0.31,
+          "r2": 0.97347
+        },
+        "8000": {
+          "seconds": 0.1692,
+          "r2": 0.95263
+        }
+      }
+    },
+    {
+      "id": "vocal-booth",
+      "mode": "room",
+      "targetSeconds": 0.38,
+      "peak": 0.02296,
+      "octaves": {
+        "125": {
+          "seconds": 0.3717,
+          "r2": 0.9726
+        },
+        "1000": {
+          "seconds": 0.38,
+          "r2": 0.99626
+        },
+        "8000": {
+          "seconds": 0.2403,
+          "r2": 0.98082
+        }
+      }
+    },
+    {
+      "id": "kick-live-room",
+      "mode": "room",
+      "targetSeconds": 0.42,
+      "peak": 0.03548,
+      "octaves": {
+        "125": {
+          "seconds": 0.215,
+          "r2": 0.93395
+        },
+        "1000": {
+          "seconds": 0.4199,
+          "r2": 0.99388
+        },
+        "8000": {
+          "seconds": 0.2824,
+          "r2": 0.97304
+        }
+      }
+    },
+    {
+      "id": "garage-drum-room",
+      "mode": "room",
+      "targetSeconds": 0.85,
+      "peak": 0.04695,
+      "octaves": {
+        "125": {
+          "seconds": 0.8224,
+          "r2": 0.99678
+        },
+        "1000": {
+          "seconds": 0.85,
+          "r2": 0.99944
+        },
+        "8000": {
+          "seconds": 0.5972,
+          "r2": 0.99837
+        }
+      }
+    },
+    {
+      "id": "jv-piano-room",
+      "mode": "room",
+      "targetSeconds": 0.73,
+      "peak": 0.03288,
+      "octaves": {
+        "125": {
+          "seconds": 0.7732,
+          "r2": 0.99733
+        },
+        "1000": {
+          "seconds": 0.73,
+          "r2": 0.99942
+        },
+        "8000": {
+          "seconds": 0.5211,
+          "r2": 0.99948
+        }
+      }
+    },
+    {
+      "id": "pluck-atmosphere",
+      "mode": "trance-space",
+      "targetSeconds": 4.5,
+      "peak": 0.01891,
+      "octaves": {
+        "125": {
+          "seconds": 4.5049,
+          "r2": 0.99659
+        },
+        "1000": {
+          "seconds": 4.5,
+          "r2": 0.99982
+        },
+        "8000": {
+          "seconds": 3.0983,
+          "r2": 0.99995
+        }
+      }
+    },
+    {
+      "id": "breakdown-infinity",
+      "mode": "trance-space",
+      "targetSeconds": 15,
+      "peak": 0.01378,
+      "octaves": {
+        "125": {
+          "seconds": 14.5636,
+          "r2": 0.99899
+        },
+        "1000": {
+          "seconds": 15.0,
+          "r2": 0.99993
+        },
+        "8000": {
+          "seconds": 9.8084,
+          "r2": 0.99969
+        }
+      }
+    },
+    {
+      "id": "cloudburst-lead",
+      "mode": "trance-space",
+      "targetSeconds": 6.4,
+      "peak": 0.01239,
+      "octaves": {
+        "125": {
+          "seconds": 6.1374,
+          "r2": 0.9988
+        },
+        "1000": {
+          "seconds": 6.4,
+          "r2": 0.99991
+        },
+        "8000": {
+          "seconds": 4.3349,
+          "r2": 0.9998
+        }
+      }
+    },
+    {
+      "id": "glacial-chords",
+      "mode": "trance-space",
+      "targetSeconds": 8.8,
+      "peak": 0.01174,
+      "octaves": {
+        "125": {
+          "seconds": 8.7939,
+          "r2": 0.99929
+        },
+        "1000": {
+          "seconds": 8.8,
+          "r2": 0.99995
+        },
+        "8000": {
+          "seconds": 4.6731,
+          "r2": 0.99984
+        }
+      }
+    },
+    {
+      "id": "303-vapor-trail",
+      "mode": "trance-space",
+      "targetSeconds": 3.35,
+      "peak": 0.0126,
+      "octaves": {
+        "125": {
+          "seconds": 3.1036,
+          "r2": 0.99837
+        },
+        "1000": {
+          "seconds": 3.35,
+          "r2": 0.99982
+        },
+        "8000": {
+          "seconds": 2.2815,
+          "r2": 0.99992
+        }
+      }
+    },
+    {
+      "id": "hold-the-breakdown",
+      "mode": "infinite-space",
+      "targetSeconds": 8,
+      "peak": 0.01725,
+      "octaves": {
+        "125": {
+          "seconds": 7.6623,
+          "r2": 0.99898
+        },
+        "1000": {
+          "seconds": 8.0,
+          "r2": 0.99979
+        },
+        "8000": {
+          "seconds": 5.2894,
+          "r2": 0.99984
+        }
+      }
+    },
+    {
+      "id": "captured-choir",
+      "mode": "infinite-space",
+      "targetSeconds": 6.2,
+      "peak": 0.01615,
+      "octaves": {
+        "125": {
+          "seconds": 5.9467,
+          "r2": 0.99789
+        },
+        "1000": {
+          "seconds": 6.2,
+          "r2": 0.99976
+        },
+        "8000": {
+          "seconds": 4.1365,
+          "r2": 0.99987
+        }
+      }
+    },
+    {
+      "id": "suspended-supersaw",
+      "mode": "infinite-space",
+      "targetSeconds": 5.8,
+      "peak": 0.0142,
+      "octaves": {
+        "125": {
+          "seconds": 5.5891,
+          "r2": 0.99798
+        },
+        "1000": {
+          "seconds": 5.8,
+          "r2": 0.9999
+        },
+        "8000": {
+          "seconds": 3.9338,
+          "r2": 0.99988
+        }
+      }
+    },
+    {
+      "id": "glass-pedal-tone",
+      "mode": "infinite-space",
+      "targetSeconds": 4.4,
+      "peak": 0.02283,
+      "octaves": {
+        "125": {
+          "seconds": 4.0377,
+          "r2": 0.99767
+        },
+        "1000": {
+          "seconds": 4.4,
+          "r2": 0.99977
+        },
+        "8000": {
+          "seconds": 3.0037,
+          "r2": 0.99991
+        }
+      }
+    },
+    {
+      "id": "endless-dub-mist",
+      "mode": "infinite-space",
+      "targetSeconds": 10.5,
+      "peak": 0.01109,
+      "octaves": {
+        "125": {
+          "seconds": 10.2774,
+          "r2": 0.99921
+        },
+        "1000": {
+          "seconds": 10.5,
+          "r2": 0.99985
+        },
+        "8000": {
+          "seconds": 5.2243,
+          "r2": 0.99974
+        }
+      }
+    },
+    {
+      "id": "gated-909-snare",
+      "mode": "nonlinear-gated",
+      "targetSeconds": 1.55,
+      "peak": 0.02317,
+      "octaves": {
+        "125": {
+          "seconds": 0.1759,
+          "r2": 0.85204
+        },
+        "1000": {
+          "seconds": 0.2031,
+          "r2": 0.82817
+        },
+        "8000": {
+          "seconds": 0.2,
+          "r2": 0.87308
+        }
+      }
+    },
+    {
+      "id": "gated-atmosphere",
+      "mode": "nonlinear-gated",
+      "targetSeconds": 2.5,
+      "peak": 0.02387,
+      "octaves": {
+        "125": {
+          "seconds": 0.3039,
+          "r2": 0.90468
+        },
+        "1000": {
+          "seconds": 0.3783,
+          "r2": 0.85563
+        },
+        "8000": {
+          "seconds": 0.4219,
+          "r2": 0.86423
+        }
+      }
+    },
+    {
+      "id": "reverse-clap-bloom",
+      "mode": "nonlinear-gated",
+      "targetSeconds": 2.2,
+      "peak": 0.01444,
+      "octaves": {
+        "125": {
+          "seconds": 0.0921,
+          "r2": 0.96072
+        },
+        "1000": {
+          "seconds": 0.0838,
+          "r2": 0.91126
+        },
+        "8000": {
+          "seconds": 0.1075,
+          "r2": 0.84134
+        }
+      }
+    },
+    {
+      "id": "eurodance-tom-gate",
+      "mode": "nonlinear-gated",
+      "targetSeconds": 1.35,
+      "peak": 0.02651,
+      "octaves": {
+        "125": {
+          "seconds": 0.242,
+          "r2": 0.8649
+        },
+        "1000": {
+          "seconds": 0.2226,
+          "r2": 0.87294
+        },
+        "8000": {
+          "seconds": 0.2895,
+          "r2": 0.85123
+        }
+      }
+    },
+    {
+      "id": "industrial-slam",
+      "mode": "nonlinear-gated",
+      "targetSeconds": 2.6,
+      "peak": 0.02102,
+      "octaves": {
+        "125": {
+          "seconds": 0.655,
+          "r2": 0.77412
+        },
+        "1000": {
+          "seconds": 0.4688,
+          "r2": 0.77627
+        },
+        "8000": {
+          "seconds": 0.5404,
+          "r2": 0.81656
+        }
+      }
+    },
+    {
+      "id": "luminous-hall",
+      "mode": "concert-hall",
+      "targetSeconds": 3.8,
+      "peak": 0.02676,
+      "octaves": {
+        "125": {
+          "seconds": 2.8266,
+          "r2": 0.99859
+        },
+        "1000": {
+          "seconds": 3.8,
+          "r2": 0.99994
+        },
+        "8000": {
+          "seconds": 3.1784,
+          "r2": 0.99997
+        }
+      }
+    },
+    {
+      "id": "silver-909-splash",
+      "mode": "classic-plate",
+      "targetSeconds": 1.65,
+      "peak": 0.01946,
+      "octaves": {
+        "125": {
+          "seconds": 1.4734,
+          "r2": 0.99441
+        },
+        "1000": {
+          "seconds": 1.65,
+          "r2": 0.99945
+        },
+        "8000": {
+          "seconds": 1.1676,
+          "r2": 0.99798
+        }
+      }
+    },
+    {
+      "id": "wide-vocal-silk",
+      "mode": "smooth-plate",
+      "targetSeconds": 3.05,
+      "peak": 0.00939,
+      "octaves": {
+        "125": {
+          "seconds": 2.8295,
+          "r2": 0.9985
+        },
+        "1000": {
+          "seconds": 3.05,
+          "r2": 0.9997
+        },
+        "8000": {
+          "seconds": 2.0766,
+          "r2": 0.99992
+        }
+      }
+    },
+    {
+      "id": "midnight-fm-plate",
+      "mode": "vintage-plate",
+      "targetSeconds": 2.45,
+      "peak": 0.01281,
+      "octaves": {
+        "125": {
+          "seconds": 2.2173,
+          "r2": 0.99613
+        },
+        "1000": {
+          "seconds": 2.45,
+          "r2": 0.99949
+        },
+        "8000": {
+          "seconds": 1.3512,
+          "r2": 0.99708
+        }
+      }
+    },
+    {
+      "id": "afterhours-supersaw",
+      "mode": "random-hall",
+      "targetSeconds": 6.7,
+      "peak": 0.01835,
+      "octaves": {
+        "125": {
+          "seconds": 6.1425,
+          "r2": 0.99932
+        },
+        "1000": {
+          "seconds": 6.7,
+          "r2": 0.99994
+        },
+        "8000": {
+          "seconds": 4.6948,
+          "r2": 0.99986
+        }
+      }
+    },
+    {
+      "id": "warm-rhodes-chamber",
+      "mode": "chamber",
+      "targetSeconds": 1.32,
+      "peak": 0.02086,
+      "octaves": {
+        "125": {
+          "seconds": 1.1308,
+          "r2": 0.99664
+        },
+        "1000": {
+          "seconds": 1.32,
+          "r2": 0.99854
+        },
+        "8000": {
+          "seconds": 0.7747,
+          "r2": 0.99974
+        }
+      }
+    },
+    {
+      "id": "telecaster-live-room",
+      "mode": "room",
+      "targetSeconds": 0.83,
+      "peak": 0.02248,
+      "octaves": {
+        "125": {
+          "seconds": 0.8737,
+          "r2": 0.9972
+        },
+        "1000": {
+          "seconds": 0.83,
+          "r2": 0.99968
+        },
+        "8000": {
+          "seconds": 0.6235,
+          "r2": 0.99992
+        }
+      }
+    },
+    {
+      "id": "orbiting-arpeggio",
+      "mode": "trance-space",
+      "targetSeconds": 5.2,
+      "peak": 0.01751,
+      "octaves": {
+        "125": {
+          "seconds": 4.8629,
+          "r2": 0.99933
+        },
+        "1000": {
+          "seconds": 5.2,
+          "r2": 0.99991
+        },
+        "8000": {
+          "seconds": 3.4748,
+          "r2": 0.99988
+        }
+      }
+    },
+    {
+      "id": "frozen-piano-halo",
+      "mode": "infinite-space",
+      "targetSeconds": 9.5,
+      "peak": 0.01804,
+      "octaves": {
+        "125": {
+          "seconds": 9.5417,
+          "r2": 0.9979
+        },
+        "1000": {
+          "seconds": 9.5,
+          "r2": 0.9996
+        },
+        "8000": {
+          "seconds": 6.117,
+          "r2": 0.99989
+        }
+      }
+    },
+    {
+      "id": "sixteenth-snare-gate",
+      "mode": "nonlinear-gated",
+      "targetSeconds": 1.25,
+      "peak": 0.02271,
+      "octaves": {
+        "125": {
+          "seconds": 0.0827,
+          "r2": 0.96294
+        },
+        "1000": {
+          "seconds": 0.1025,
+          "r2": 0.88049
+        },
+        "8000": {
+          "seconds": 0.1045,
+          "r2": 0.92005
+        }
+      }
+    },
+    {
+      "id": "trance-mega-space",
+      "mode": "trance-space",
+      "targetSeconds": 11,
+      "peak": 0.0113,
+      "octaves": {
+        "125": {
+          "seconds": 10.2978,
+          "r2": 0.99934
+        },
+        "1000": {
+          "seconds": 11.0,
+          "r2": 0.99992
+        },
+        "8000": {
+          "seconds": 7.2864,
+          "r2": 0.99995
+        }
+      }
+    },
+    {
+      "id": "velvet-grand-hall",
+      "mode": "velvet-hall",
+      "targetSeconds": 2.8,
+      "peak": 0.01292,
+      "octaves": {
+        "125": {
+          "seconds": 2.7136,
+          "r2": 0.99859
+        },
+        "1000": {
+          "seconds": 2.8,
+          "r2": 0.9998
+        },
+        "8000": {
+          "seconds": 2.041,
+          "r2": 0.99997
+        }
+      }
+    },
+    {
+      "id": "velvet-vocal-hall",
+      "mode": "velvet-hall",
+      "targetSeconds": 2.2,
+      "peak": 0.01091,
+      "octaves": {
+        "125": {
+          "seconds": 1.9755,
+          "r2": 0.99834
+        },
+        "1000": {
+          "seconds": 2.2,
+          "r2": 0.99989
+        },
+        "8000": {
+          "seconds": 1.7319,
+          "r2": 0.99994
+        }
+      }
+    },
+    {
+      "id": "velvet-cinema-hall",
+      "mode": "velvet-hall",
+      "targetSeconds": 5.5,
+      "peak": 0.00814,
+      "octaves": {
+        "125": {
+          "seconds": 5.2875,
+          "r2": 0.99954
+        },
+        "1000": {
+          "seconds": 5.5,
+          "r2": 0.99974
+        },
+        "8000": {
+          "seconds": 3.946,
+          "r2": 0.99999
+        }
+      }
+    },
+    {
+      "id": "shimmer-breakdown",
+      "mode": "shimmer-hall",
+      "targetSeconds": 7.0,
+      "peak": 0.00793,
+      "octaves": {
+        "125": {
+          "seconds": 7.5499,
+          "r2": 0.99841
+        },
+        "1000": {
+          "seconds": 7.0,
+          "r2": 0.9997
+        },
+        "8000": {
+          "seconds": 6.1483,
+          "r2": 0.99974
+        }
+      }
+    },
+    {
+      "id": "octave-shimmer-pad",
+      "mode": "shimmer-hall",
+      "targetSeconds": 9.0,
+      "peak": 0.00745,
+      "octaves": {
+        "125": {
+          "seconds": 12.6743,
+          "r2": 0.99233
+        },
+        "1000": {
+          "seconds": 9.0,
+          "r2": 0.99982
+        },
+        "8000": {
+          "seconds": 8.8632,
+          "r2": 0.99983
+        }
+      }
+    },
+    {
+      "id": "shimmer-lead-halo",
+      "mode": "shimmer-hall",
+      "targetSeconds": 4.0,
+      "peak": 0.00817,
+      "octaves": {
+        "125": {
+          "seconds": 3.8789,
+          "r2": 0.9981
+        },
+        "1000": {
+          "seconds": 4.0,
+          "r2": 0.99875
+        },
+        "8000": {
+          "seconds": 3.3579,
+          "r2": 0.99953
+        }
+      }
+    }
+  ]
+}

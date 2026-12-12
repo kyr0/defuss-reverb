@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>defuss-reverb: algorithmic stereo reverbs that run in your browser</title>
+<meta name="description" content="defuss-reverb: plates, halls, a chamber, a room, two CloudSeed spaces and a gated reverb in WebAssembly. Play a demo song through 67 programs, shape the tail, drive it over MIDI and measure its decay." />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0b1118" />
+<link rel="stylesheet" href="./lib/fonts/bricolage-grotesque/index.css" />
+<link rel="stylesheet" href="./lib/fonts/instrument-sans/index.css" />
+<link rel="stylesheet" href="./lib/fonts/jetbrains-mono/index.css" />
+<link rel="stylesheet" href="./lib/dist/ui/style.css" />
+<link rel="stylesheet" href="./site.css" />
+<script src="./coi.js"></script>
+<script type="importmap">{
+ "imports": {
+  "ringbuf.js": "./lib/ringbuf.mjs",
+  "defuss-reverb/ui": "./lib/dist/ui/index.js",
+  "defuss-reverb/graph": "./lib/dist/graph.js",
+  "#reverb/": "./lib/"
+ }
+}</script>
+</head>
+<body>
+<div id="dr-site"></div>
+<noscript>defuss-reverb needs JavaScript to run its editor and WebAssembly audio engine.</noscript>
+<script type="module" src="./lib/site.js"></script>
+</body>
+</html>

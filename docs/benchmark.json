@@ -1,0 +1,91 @@
+{
+  "node": "v24.22.3",
+  "v8": "13.6.233.17-node.63",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "rate": 48000,
+  "block": 128,
+  "audioSeconds": 3,
+  "medianRuns": 5,
+  "rows": [
+    {
+      "mode": "Classic Plate",
+      "preset": "909 Clap",
+      "scalarMs": 30.8,
+      "simdMs": 28.85,
+      "speedup": 1.068,
+      "simdRealtime": 104
+    },
+    {
+      "mode": "Smooth Plate",
+      "preset": "Euphoric Lead",
+      "scalarMs": 28.67,
+      "simdMs": 29.5,
+      "speedup": 0.972,
+      "simdRealtime": 101.7
+    },
+    {
+      "mode": "Vintage Plate",
+      "preset": "Classic 1999 Trance",
+      "scalarMs": 32.11,
+      "simdMs": 31.42,
+      "speedup": 1.022,
+      "simdRealtime": 95.5
+    },
+    {
+      "mode": "Concert Hall",
+      "preset": "Luminous Hall",
+      "scalarMs": 69.68,
+      "simdMs": 47.31,
+      "speedup": 1.473,
+      "simdRealtime": 63.4
+    },
+    {
+      "mode": "Random Hall",
+      "preset": "Supersaw Cathedral",
+      "scalarMs": 50.22,
+      "simdMs": 35.86,
+      "speedup": 1.4,
+      "simdRealtime": 83.7
+    },
+    {
+      "mode": "Chamber",
+      "preset": "Drum Glue Chamber",
+      "scalarMs": 60.09,
+      "simdMs": 44.6,
+      "speedup": 1.347,
+      "simdRealtime": 67.3
+    },
+    {
+      "mode": "Room",
+      "preset": "909 Hat Room",
+      "scalarMs": 32.85,
+      "simdMs": 25.95,
+      "speedup": 1.266,
+      "simdRealtime": 115.6
+    },
+    {
+      "mode": "Trance Space",
+      "preset": "Pluck Atmosphere",
+      "scalarMs": 144.93,
+      "simdMs": 68.95,
+      "speedup": 2.102,
+      "simdRealtime": 43.5
+    },
+    {
+      "mode": "Infinite Space",
+      "preset": "Hold the Breakdown",
+      "scalarMs": 152.97,
+      "simdMs": 70.73,
+      "speedup": 2.163,
+      "simdRealtime": 42.4
+    },
+    {
+      "mode": "Nonlinear / Gated",
+      "preset": "Gated 909 Snare",
+      "scalarMs": 60.82,
+      "simdMs": 46.16,
+      "speedup": 1.318,
+      "simdRealtime": 65
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "fields": [
+    {
+      "name": "preset",
+      "member": "preset",
+      "min": 0,
+      "max": 66,
+      "unit": "",
+      "label": "Preset"
+    },
+    {
+      "name": "mode",
+      "member": "mode",
+      "min": 0,
+      "max": 11,
+      "unit": "",
+      "label": "Mode"
+    },
+    {
+      "name": "decay",
+      "member": "rt60S",
+      "min": 0.1,
+      "max": 30,
+      "unit": "s",
+      "label": "Decay"
+    },
+    {
+      "name": "preDelay",
+      "member": "preMs",
+      "min": 0,
+      "max": 500,
+      "unit": "ms",
+      "label": "Pre-delay"
+    },
+    {
+      "name": "preBeats",
+      "member": "preBeats",
+      "min": 0,
+      "max": 1,
+      "unit": "beats",
+      "label": "Synced pre-delay"
+    },
+    {
+      "name": "size",
+      "member": "size",
+      "min": 0.6,
+      "max": 2.5,
+      "unit": "×",
+      "label": "Size"
+    },
+    {
+      "name": "diffusion",
+      "member": "diffusion",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Diffusion"
+    },
+    {
+      "name": "lowRatio",
+      "member": "lowRatio",
+      "min": 0.125,
+      "max": 4,
+      "unit": "×",
+      "label": "Bass decay"
+    },
+    {
+      "name": "highRatio",
+      "member": "highRatio",
+      "min": 0.125,
+      "max": 4,
+      "unit": "×",
+      "label": "Treble decay"
+    },
+    {
+      "name": "lowHz",
+      "member": "lowXHz",
+      "min": 40,
+      "max": 1400,
+      "unit": "Hz",
+      "label": "Bass transition"
+    },
+    {
+      "name": "highHz",
+      "member": "highXHz",
+      "min": 2000,
+      "max": 12000,
+      "unit": "Hz",
+      "label": "Treble transition"
+    },
+    {
+      "name": "modRate",
+      "member": "modHz",
+      "min": 0,
+      "max": 1.2,
+      "unit": "Hz",
+      "label": "Mod rate"
+    },
+    {
+      "name": "modDepth",
+      "member": "modMs",
+      "min": 0,
+      "max": 2,
+      "unit": "ms",
+      "label": "Mod depth"
+    },
+    {
+      "name": "lowCut",
+      "member": "hpHz",
+      "min": 20,
+      "max": 1800,
+      "unit": "Hz",
+      "label": "Wet low cut"
+    },
+    {
+      "name": "highCut",
+      "member": "lpHz",
+      "min": 2000,
+      "max": 20000,
+      "unit": "Hz",
+      "label": "Wet high cut"
+    },
+    {
+      "name": "early",
+      "member": "early",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Early level"
+    },
+    {
+      "name": "width",
+      "member": "width",
+      "min": 0,
+      "max": 2.5,
+      "unit": "×",
+      "label": "Width"
+    },
+    {
+      "name": "bloom",
+      "member": "bloomMs",
+      "min": 0,
+      "max": 150,
+      "unit": "ms",
+      "label": "Bloom"
+    },
+    {
+      "name": "drive",
+      "member": "driveDb",
+      "min": 0,
+      "max": 12,
+      "unit": "dB",
+      "label": "Drive"
+    },
+    {
+      "name": "bits",
+      "member": "bits",
+      "min": 0,
+      "max": 20,
+      "unit": "bit",
+      "label": "Input quantization"
+    },
+    {
+      "name": "duck",
+      "member": "duckDb",
+      "min": 0,
+      "max": 12,
+      "unit": "dB",
+      "label": "Ducking"
+    },
+    {
+      "name": "duckBeats",
+      "member": "duckReleaseBeats",
+      "min": 0.125,
+      "max": 2,
+      "unit": "beats",
+      "label": "Duck release"
+    },
+    {
+      "name": "gateAttack",
+      "member": "gateAttackMs",
+      "min": 1,
+      "max": 200,
+      "unit": "ms",
+      "label": "Gate attack"
+    },
+    {
+      "name": "gateHold",
+      "member": "gateHoldMs",
+      "min": 0,
+      "max": 600,
+      "unit": "ms",
+      "label": "Gate hold"
+    },
+    {
+      "name": "gateRelease",
+      "member": "gateReleaseMs",
+      "min": 5,
+      "max": 400,
+      "unit": "ms",
+      "label": "Gate release"
+    },
+    {
+      "name": "gateThreshold",
+      "member": "gateThresholdDb",
+      "min": -60,
+      "max": -12,
+      "unit": "dB",
+      "label": "Gate threshold"
+    },
+    {
+      "name": "captureMs",
+      "member": "freezeWindowMs",
+      "min": 500,
+      "max": 3000,
+      "unit": "ms",
+      "label": "Freeze window"
+    },
+    {
+      "name": "seed",
+      "member": "seed",
+      "min": 1,
+      "max": 1000000,
+      "unit": "",
+      "label": "Seed"
+    },
+    {
+      "name": "wet",
+      "member": "wet",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Wet"
+    },
+    {
+      "name": "tempo",
+      "member": "tempo",
+      "min": 30,
+      "max": 300,
+      "unit": "bpm",
+      "label": "Tempo"
+    },
+    {
+      "name": "freeze",
+      "member": "freeze",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Freeze"
+    },
+    {
+      "name": "distance",
+      "member": "distance",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Distance"
+    },
+    {
+      "name": "brightness",
+      "member": "brightness",
+      "min": -9,
+      "max": 9,
+      "unit": "dB",
+      "label": "Brightness"
+    },
+    {
+      "name": "clarity",
+      "member": "clarity",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Clarity"
+    },
+    {
+      "name": "spaceX",
+      "member": "spaceX",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Space X"
+    },
+    {
+      "name": "spaceY",
+      "member": "spaceY",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Space Y"
+    },
+    {
+      "name": "midHz",
+      "member": "midHz",
+      "min": 180,
+      "max": 6000,
+      "unit": "Hz",
+      "label": "Mid decay frequency"
+    },
+    {
+      "name": "midRatio",
+      "member": "midRatio",
+      "min": 0.125,
+      "max": 4,
+      "unit": "×",
+      "label": "Mid decay"
+    },
+    {
+      "name": "eqLowHz",
+      "member": "eqLowHz",
+      "min": 30,
+      "max": 1500,
+      "unit": "Hz",
+      "label": "Low shelf"
+    },
+    {
+      "name": "eqLowDb",
+      "member": "eqLowDb",
+      "min": -12,
+      "max": 12,
+      "unit": "dB",
+      "label": "Low gain"
+    },
+    {
+      "name": "eqMidHz",
+      "member": "eqMidHz",
+      "min": 100,
+      "max": 14000,
+      "unit": "Hz",
+      "label": "Bell frequency"
+    },
+    {
+      "name": "eqMidDb",
+      "member": "eqMidDb",
+      "min": -12,
+      "max": 12,
+      "unit": "dB",
+      "label": "Bell gain"
+    },
+    {
+      "name": "eqMidQ",
+      "member": "eqMidQ",
+      "min": 0.25,
+      "max": 8,
+      "unit": "",
+      "label": "Bell Q"
+    },
+    {
+      "name": "eqHighHz",
+      "member": "eqHighHz",
+      "min": 1500,
+      "max": 18000,
+      "unit": "Hz",
+      "label": "High shelf"
+    },
+    {
+      "name": "eqHighDb",
+      "member": "eqHighDb",
+      "min": -12,
+      "max": 12,
+      "unit": "dB",
+      "label": "High gain"
+    },
+    {
+      "name": "inputGain",
+      "member": "inputGain",
+      "min": -24,
+      "max": 12,
+      "unit": "dB",
+      "label": "Input gain"
+    },
+    {
+      "name": "outputGain",
+      "member": "outputGain",
+      "min": -24,
+      "max": 12,
+      "unit": "dB",
+      "label": "Output gain"
+    },
+    {
+      "name": "bypass",
+      "member": "bypass",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Bypass"
+    },
+    {
+      "name": "preLowHz",
+      "member": "preLowHz",
+      "min": 30,
+      "max": 1500,
+      "unit": "Hz",
+      "label": "Pre low shelf"
+    },
+    {
+      "name": "preLowDb",
+      "member": "preLowDb",
+      "min": -12,
+      "max": 12,
+      "unit": "dB",
+      "label": "Pre low gain"
+    },
+    {
+      "name": "preMidHz",
+      "member": "preMidHz",
+      "min": 100,
+      "max": 14000,
+      "unit": "Hz",
+      "label": "Pre bell frequency"
+    },
+    {
+      "name": "preMidDb",
+      "member": "preMidDb",
+      "min": -12,
+      "max": 12,
+      "unit": "dB",
+      "label": "Pre bell gain"
+    },
+    {
+      "name": "preMidQ",
+      "member": "preMidQ",
+      "min": 0.25,
+      "max": 8,
+      "unit": "",
+      "label": "Pre bell Q"
+    },
+    {
+      "name": "preHighHz",
+      "member": "preHighHz",
+      "min": 1500,
+      "max": 18000,
+      "unit": "Hz",
+      "label": "Pre high shelf"
+    },
+    {
+      "name": "preHighDb",
+      "member": "preHighDb",
+      "min": -12,
+      "max": 12,
+      "unit": "dB",
+      "label": "Pre high gain"
+    },
+    {
+      "name": "shimmer",
+      "member": "shimmer",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Shimmer"
+    },
+    {
+      "name": "gainMatch",
+      "member": "gainMatch",
+      "min": 0,
+      "max": 1,
+      "unit": "",
+      "label": "Gain compensation"
+    }
+  ],
+  "defaults": {
+    "tempo": 138,
+    "freeze": 0,
+    "distance": 0,
+    "brightness": 0,
+    "clarity": 0,
+    "spaceX": 0.5,
+    "spaceY": 0.5,
+    "midHz": 1000,
+    "midRatio": 1,
+    "eqLowHz": 220,
+    "eqLowDb": 0,
+    "eqMidHz": 1000,
+    "eqMidDb": 0,
+    "eqMidQ": 0.85,
+    "eqHighHz": 5200,
+    "eqHighDb": 0,
+    "inputGain": 0,
+    "outputGain": 0,
+    "bypass": 0,
+    "preLowHz": 220,
+    "preLowDb": 0,
+    "preMidHz": 1000,
+    "preMidDb": 0,
+    "preMidQ": 0.85,
+    "preHighHz": 5200,
+    "preHighDb": 0,
+    "shimmer": 0.5,
+    "gainMatch": 1
+  },
+  "initial": "luminous-hall"
+}

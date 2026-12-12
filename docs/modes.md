@@ -1,0 +1,54 @@
+# DSP and editor
+
+Every mode shares one sample path from the input trim to the wet/dry mix; only the network in its middle changes. A key detector runs in parallel, and external key audio reaches only that detector. The CloudSeed modes supply their own early reflections. The plate and feedback-network modes share one early field: 24 sparse taps per ear on a jittered grid, from 2.5 ms × Size up to the arrival of the network's first pass, then three short allpasses ([return.hpp](../src/dsp/return.hpp)). The common path is implemented in [engine.cpp](../src/dsp/engine.cpp).
+
+```mermaid
+flowchart LR
+  trim["Input trim"] --> pre["Predelay readheads L, R, key"]
+  trim --> key["Key detector"]
+  pre --> band["Wet input bandwidth"]
+  band --> preeq["Pre EQ"]
+  preeq --> net["Early, bloom and late network"]
+  net --> freeze["Freeze capture"]
+  freeze --> width["Stereo width and dispersion"]
+  width --> eq["Wet output EQ"]
+  eq --> gain["Keyed gain"]
+  key --> gain
+  pre --> gain
+  gain --> mix["Wet/dry mix"]
+  trim --> mix
+  mix --> match["Gain compensation"]
+  match --> out["Output trim"]
+  src["Original input"] --> match
+```
+
+Gain compensation scales the mix so its ITU-R BS.1770 loudness over the last 3 s equals the original input's, using defuss-audio-processors' loudness match ([loudness_match.h](../src/dsp/dap/utilities/loudness_match.h)); Output trim follows it. It sits in the engine rather than in the editor's audio graph, so live playback, previews, exports and hosts hear the same gain.
+
+| Mode | Network and specialization | Implementation |
+|---|---|---|
+| Classic Plate | Four serial input allpasses feed Dattorro's cross-coupled two-arm figure eight. Each arm has two allpasses and two delays. Fourteen output taps provide stereo pickup. Delay lengths scale from 29,761 Hz | [Plate](../src/dsp/plate.hpp) |
+| Smooth Plate | Six input diffusion stages and independent signed output allpasses spread a lead across stereo without a separate chorus | [Plate](../src/dsp/plate.hpp) |
+| Vintage Plate | A normalized tanh input drive and selectable quantization precede the four-stage plate. The factory programs also restrict wet bandwidth | [Plate](../src/dsp/plate.hpp) |
+| Concert Hall | Eight channels, four stages of signed, delayed Hadamard diffusion and Householder feedback. Base feedback delays are 51 ms × size × 2^(i/8) | [FDN](../src/dsp/fdn.hpp) |
+| Random Hall | Four diffusion stages and a 57 ms base. Each line uses an independent seeded, eased, variable-duration random delay trajectory | [FDN](../src/dsp/fdn.hpp) |
+| Chamber | Five dense diffuser stages feed shorter lines with an 18 ms base | [FDN](../src/dsp/fdn.hpp) |
+| Room | The shared early field, which carries most of the return, beside a two-stage FDN with a 9 ms base | [Early field](../src/dsp/return.hpp) · [FDN](../src/dsp/fdn.hpp) |
+| Trance Space | Independent cross-seeded stereo multitaps, 3–6 input allpasses and eight parallel modulated lines per channel. Three post allpasses and a 64-sample feedback transit follow each line. Only the first post allpass is modulated and the input allpasses are not, where upstream modulates all of them | [CloudSeed specialization](../src/dsp/cloud.hpp) · [Upstream channel](https://github.com/GhostNoteAudio/CloudSeedCore/blob/deb21ded9eb7dad9b3ff94ce1ba96a963716594e/DSP/ReverbChannel.h) |
+| Infinite Space | The Space network plus Freeze: pressing it takes one fixed slice of the return, 0.5–3 s, and loops it back into the network, which keeps reverberating it. Freeze fades the input out and the slice in over 60 ms. Freeze also works as a performance control on the other modes | [CloudSeed](../src/dsp/cloud.hpp) · [Freeze](../src/dsp/return.hpp) |
+| Nonlinear / Gated | A four-stage FDN with a 21 ms base is multiplied by an attack/hold/release envelope. A Schmitt detector uses the delayed key, so adjusting predelay keeps the gate aligned. Freeze opens the envelope as it fades in, so a held tail outlives its input | [FDN](../src/dsp/fdn.hpp) · [Gate](../src/dsp/return.hpp) |
+| Velvet Hall | Concert Hall's diffuser and lines with unmodulated delays. The feedback matrix is a velvet feedback matrix: a Hadamard matrix, one short delay per path on a 0.62 ms grid, then a Kronecker product of three plane rotations whose angles drift around 45 degrees | [FDN](../src/dsp/fdn.hpp) |
+| Shimmer Hall | Concert Hall's network with four of the eight feedback paths passing through delay-line pitch shifters an octave up, so every pass lifts part of the tail by an octave | [FDN](../src/dsp/fdn.hpp) |
+
+**Freeze.** Pressing Freeze takes the wet signal's last Freeze window as a fixed base and never changes it until the release: new input, Gain compensation and size or mode changes leave it as it is, and a program change releases it. The base loops at whole-sample positions, so nothing is resampled or aliased. Its start is placed within 5 ms where the waveform best continues the slice's end, and its last up to 100 ms crossfade into the samples before the start with gains set by their correlation r, so that a² + b² + 2abr = 1 and power holds across the seam. Per 10 ms frame, a gain brings the base to the level of its last 200 ms, so the loop has no envelope of its own. The base replaces the input of the network, which smears the seam and every repetition into one field. It enters at the level that keeps the output at the press level: an estimate from the network's input and output energies, then a trim at the speed the network's energy follows, with a leveler that bridges the first one to three seconds. The network's own motion stays, as on any held input. A plain loop played out directly would instead replay the capture's own decay as a sag and a jump at every repetition.
+
+**Decay.** The nominal gain of one feedback transit lasting T seconds is 10^(−3T/RT60). Per-line bass and treble shelves and an optional mid peaking filter shape the loop; each shelf's halfway point sits on its crossover, its depth meets the requested ratio an octave beyond it, and the plates, whose long arms need deep cuts per pass, use second-order shelves. The sum of requested positive relative gains is bounded by the nominal loop loss. Factory calibration uses measured stereo 1 kHz octave-band T30 with freeze disengaged. The decay graph shows the requested frequency contour. Each network has its own measured response. The post-EQ scope plots the magnitude of the same low shelf, bell and high shelf coefficients used by the DSP, including Brightness. Its curves can be inspected with either axis selected. [Filter code](../src/dsp/common.hpp) · [Display response](../src/ui/response.ts) · [Measurements](decay-measurements.json)
+
+**Coloration.** Every feedback network keeps fixed resonances from ringing out as a metallic tone. The bloom spreads the input through three allpasses, so it adds no comb. Each FDN feedback path holds an allpass (four times longer relative to the line in rooms and chambers, whose short lines leave few modes per hertz, which also get a second, shorter allpass), and the delay modulation never drops below 0.12 ms in the halls, 0.3 ms in rooms, chambers and plates, about 0.5 to 1 cent of pitch movement. Modulated delays are read with cubic interpolation, which keeps highs that linear interpolation would remove on every pass. Every plate ends in two output allpasses, so its tail turns noise-like sooner. [Measurements](verification.md) · [FDN](../src/dsp/fdn.hpp) · [Plate](../src/dsp/plate.hpp)
+
+**Velvet Hall and Shimmer Hall.** Both come from a survey of recent reverb research ([research notes](research.md)). Velvet Hall uses a velvet feedback matrix (Schlecht and Habets 2020) with a time-varying rotation as its second matrix (Schlecht and Habets 2015) and leaves its delay lines unmodulated. Unmodulated lines decay with the smoothest envelope of the FDN modes, and the rotation removes the ringing that unmodulated lines would otherwise keep. Shimmer Hall puts octave shifters inside four feedback paths. The Shimmer control hands those paths to the shifters one after another, so at most one path blends a shifted and an unshifted signal, and a linear blend never adds energy. The loss filters return the shifters' average power loss, so the decay moves less as Shimmer changes. [Measurements](verification.md#research-modes)
+
+**Perceptual field.** X runs left-to-right, Y top-to-bottom. With x=X−0.5 and y=Y−0.5 the allpass diffusion is Diffusion + 0.9(x−y), clamped to 0 to 1; delay lengths and tap counts keep the program's own Diffusion, so moving the cursor never rebuilds the network, and the decay time stays with the Decay knob. The early balance adds 0.26×Distance−0.26x−0.10y and is clamped to the range 0 to 0.95. Bloom is (preset bloom + 23 ms × Distance) × (1−0.7×Clarity), limited to 150 ms; three allpasses spread the reverb input over that span, which leaves its spectrum flat. In the lower-right quadrant a three-allpass dispersion chain is mixed in with weight max(0,2x) × max(0,2y); elsewhere it does not run. Each corner is named after what is strongest there: Reflections (top left), Density (top right, full diffusion), Echoes (bottom left, the least diffusion, so repeats stay audible) and Dispersion (bottom right). They name directions of one map, not algorithms: only the selected algorithm runs, wherever the cursor is. Moving the cursor preserves the selected algorithm. The four named dots recall specific coordinates. [DSP mapping](../src/dsp/engine.cpp) · [Editor gestures](../src/ui/index.tsx)
+
+**Analyzer.** Each foreground spectrum uses a 2048-point Hann-windowed FFT, aggregated to 108 logarithmic frequency bins. Pink shows time-domain samples on the same display. The input and mixed-output foregrounds come from separate audio buses. Each output background row uses the pre-mix wet spectrum and measured echo density. The latter divides the fraction of samples above the window RMS in magnitude by 0.31731 and clamps the result to one. Silence has zero density. Pixel opacity is 0.85 × Wet × normalized density × normalized spectral magnitude^1.45. Wet at zero or bypass makes the background transparent. The editor labels stopped previews and live audio. The standalone preview measures its own deterministic source or the imported file through the same WASM kernel. [FFT and measurement](../src/ui/signal.ts) · [Canvas layers](../src/ui/draw.ts)
+
+**SIMD.** Four consecutive time samples travel together through channel-major FDN diffuser tiles and the CloudSeed multitaps, modulated delay reads, allpasses and stereo routing. The wrapping and fractional-read boundary paths preserve scalar behavior for partial vectors, previously unwritten history and nonaligned blocks. Recursive loss filters retain their temporal dependency. The scalar build follows the same network with scalar operations. [Delay kernels](../src/dsp/common.hpp) · [Rebuild](../scripts/wasm.py)
