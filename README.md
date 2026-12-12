@@ -10,10 +10,10 @@ A standalone stereo reverb for defuss-audio-processors. It ships twelve algorith
 
 ## Install and run
 
-`bun pm pack` in the source tree produces the installable tarball `defuss-reverb-0.1.0.tgz`. Install it beside the host package, using the tarball's path:
+`bun pm pack` in the source tree produces the installable tarball `defuss-reverb-0.1.1.tgz`. Install it beside the host package, using the tarball's path:
 
 ```sh
-bun add defuss-audio-processors@0.1.1 ./defuss-reverb-0.1.0.tgz
+bun add defuss-audio-processors@0.2.1 ./defuss-reverb-0.1.1.tgz
 ```
 
 The checked-in WASM is ready to use; the JavaScript build needs Node 22.3+, Python 3.9+ and Bun 1.4.3, which manages the lockfile. `mise.toml` pins every tool, including Zig 0.14.1 for the optional DSP rebuild. The Makefile is the developer interface; `make` lists every target.
@@ -115,7 +115,7 @@ export async function connectRack(ctx: AudioContext, source: AudioNode) {
 }
 ```
 
-The package supplies the public processor, effect entry point, UI `Figures` and `bind` entry. A host registers the exports under its chosen rack or catalog key. The ring path uses the host's buffers, sample clock and control API and requires cross-origin isolation. [Host contract and MIDI map](docs/host-contract.md)
+The package supplies the public processor, effect entry point, UI `Figures` and `bind` entry. A host that defines processors itself imports `specs` from `defuss-reverb/bank`, `getPreset` from `defuss-reverb/programs`, `midiEvent` from `defuss-reverb/midi` and `wasmURL` from `defuss-reverb/graph`; none of these entries imports defuss-audio-processors at run time. A host registers the exports under its chosen rack or catalog key. The ring path uses the host's buffers, sample clock and control API and requires cross-origin isolation. [Host contract and MIDI map](docs/host-contract.md)
 
 ## Embed the editor
 

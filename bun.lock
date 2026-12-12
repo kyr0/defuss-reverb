@@ -15,14 +15,14 @@
         "@fontsource-variable/bricolage-grotesque": "5.3.1",
         "@fontsource-variable/instrument-sans": "5.3.1",
         "@fontsource-variable/jetbrains-mono": "5.3.1",
-        "defuss-audio-processors": "0.1.1",
+        "defuss-audio-processors": "0.2.1",
         "esbuild": "0.27.4",
         "oxlint": "1.97.0",
         "shiki": "^4.6.1",
         "typescript": "5.9.3",
       },
       "peerDependencies": {
-        "defuss-audio-processors": "^0.1.1",
+        "defuss-audio-processors": ">=0.1.1 <1",
       },
     },
   },
@@ -169,7 +169,7 @@
 
     "defuss": ["defuss@3.4.9", "", { "dependencies": { "@types/w3c-xmlserializer": "^2.0.4", "csstype": "^3.2.3", "defuss-runtime": "^1.3.1", "happy-dom": "^20.5.0", "w3c-xmlserializer": "^5.0.0" } }, "sha512-uLQ3wUWWLzWipolpguJxmm1l03Kd7VMjyFiXRW6+L7+fMKeXG3kCBrjEd8SACo9Tbo+hK3zZxR64eMROE3bMWg=="],
 
-    "defuss-audio-processors": ["defuss-audio-processors@0.1.1", "", { "peerDependencies": { "defuss": "3.4.9", "defuss-dson": "1.5.1", "defuss-query": "0.2.0", "defuss-shadcn": "0.10.2", "defuss-storage": "0.4.1", "defuss-store": "0.1.0" }, "optionalPeers": ["defuss", "defuss-dson", "defuss-query", "defuss-shadcn", "defuss-storage", "defuss-store"] }, "sha512-LyrtZFTgYTn/KYsxBYmG7epKBhPCaWkyXLnYXh7zjYV/L06QSv0ZAFQ+nMLSO2wKLgDqiO9k3NVy/tq1DopRTA=="],
+    "defuss-audio-processors": ["defuss-audio-processors@0.2.1", "", { "peerDependencies": { "defuss": "3.4.9", "defuss-dson": "1.5.1", "defuss-query": "0.2.0", "defuss-shadcn": "0.10.2", "defuss-storage": "0.4.1", "defuss-store": "0.1.0" }, "optionalPeers": ["defuss", "defuss-dson", "defuss-query", "defuss-shadcn", "defuss-storage", "defuss-store"] }, "sha512-dwaPEdAh+WMFBha7dIfYiCFUTyNJuWdoSKUh/z+tfVoVQQM5FHSzGbG5ko9y4mobWoYHvWoBW78lUI7fCNXsxQ=="],
 
     "defuss-dataview": ["defuss-dataview@0.10.0", "", {}, "sha512-JjYxG31B1qxFAkQIpkjkCgVxbvFrNZ68WLyTTtUKHOtEx6oyJYM40/Ho0eyJTbXwQTVdhBOdJQGozJuoypC7LQ=="],
 

@@ -19,7 +19,7 @@ if (!tgz) {
   tgz = join(e2e, (await readdir(e2e)).find((f) => f.endsWith('.tgz')));
 }
 await writeFile(join(dir, 'package.json'), JSON.stringify({ name: 'reverb-consumer', private: true, type: 'module' }));
-run(bun, ['add', '--silent', tgz, 'defuss-audio-processors@0.1.1'], dir);
+run(bun, ['add', '--silent', tgz, 'defuss-audio-processors@0.2.1'], dir);
 await copyFile(join(root, 'tests/packed-consumer.mjs'), join(dir, 'check.mjs'));
 const input = join(root, 'input'),
   output = join(root, 'output/e2e');
@@ -31,11 +31,16 @@ await writeFile(
 import { mountReverbEditor } from 'defuss-reverb/ui';
 import { Figures,processor,bind } from 'defuss-reverb/ui/effects/reverb';
 import {type Processor} from 'defuss-audio-processors';
+import { specs, presets } from 'defuss-reverb/bank';
+import { getPreset as preset } from 'defuss-reverb/programs';
+import { midiEvent as mapMidi } from 'defuss-reverb/midi';
+import { wasmURL } from 'defuss-reverb/graph';
 const p:Processor=processor; const state=getPreset('909 Clap');
 const q:Parameter='wet'; const e=midiEvent([0xb0,91,127],21);
 const graph=(ctx:AudioContext)=>createReverbNode(ctx,{params:state,events:e?[e]:[]});
 const editor=async(root:HTMLElement)=>{const ed=await mountReverbEditor(root,{params:state});await ed.loadAudio('take',new ArrayBuffer(0));};
-void [fx,p,q,graph,editor,Figures,bind];`,
+const own:Processor['spec']={name:'reverb',wasm:wasmURL('simd'),params:specs,outputs:2};
+void [fx,p,q,graph,editor,Figures,bind,presets,preset('Luminous Hall'),mapMidi([0xc0,3],0),own];`,
 );
 run(
   process.execPath,

@@ -1,6 +1,6 @@
 {
   "name": "defuss-reverb",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Algorithmic stereo reverbs that run in your browser: written in C++, compiled to WebAssembly and optimized using SIMD. Supports MIDI, live rendering, offline rendering, uses AudioWorklet and comes with a defuss UI.",
   "type": "module",
   "license": "MIT",
@@ -42,6 +42,18 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./bank": {
+      "types": "./dist/bank.d.ts",
+      "import": "./dist/bank.js"
+    },
+    "./programs": {
+      "types": "./dist/programs.d.ts",
+      "import": "./dist/programs.js"
+    },
+    "./midi": {
+      "types": "./dist/midi.d.ts",
+      "import": "./dist/midi.js"
+    },
     "./ui": {
       "types": "./dist/ui/index.d.ts",
       "import": "./dist/ui/index.js"
@@ -61,7 +73,7 @@
     "./render-worker": "./dist/render-worker.js"
   },
   "peerDependencies": {
-    "defuss-audio-processors": "^0.1.1"
+    "defuss-audio-processors": ">=0.1.1 <1"
   },
   "dependencies": {
     "defuss": "3.4.9",
@@ -74,7 +86,7 @@
     "@fontsource-variable/bricolage-grotesque": "5.3.1",
     "@fontsource-variable/instrument-sans": "5.3.1",
     "@fontsource-variable/jetbrains-mono": "5.3.1",
-    "defuss-audio-processors": "0.1.1",
+    "defuss-audio-processors": "0.2.1",
     "esbuild": "0.27.4",
     "oxlint": "1.97.0",
     "shiki": "^4.6.1",
