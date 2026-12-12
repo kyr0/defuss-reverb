@@ -73,7 +73,7 @@
     "./render-worker": "./dist/render-worker.js"
   },
   "peerDependencies": {
-    "defuss-audio-processors": "^0.1.1 || ^0.2.1"
+    "defuss-audio-processors": ">=0.1.1 <1"
   },
   "dependencies": {
     "defuss": "3.4.9",

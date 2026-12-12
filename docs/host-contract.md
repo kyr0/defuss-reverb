@@ -1,6 +1,6 @@
 # DAP and MIDI
 
-The integration target is defuss-audio-processors 0.2.1 at commit `4a07a2c212946be8f8906093b37507db1f1e4794`; the peer range also accepts 0.1.1, the target of release 0.1.0, whose processor ABI 0.2.1 keeps. Its public `defineProcessor(spec)` owns the offline loader, rack rings, worklet and patch-graph bridges. The standalone package imports that function in its DAP entry point and ships its own WASM. The independent graph entry and downloadable editor use their own loader. [Host tree](https://github.com/kyr0/defuss-audio-processors/tree/9ad8143bba87bdb033e47ea7d0be29d35771abcb) · [ABI header](https://github.com/kyr0/defuss-audio-processors/blob/9ad8143bba87bdb033e47ea7d0be29d35771abcb/wasm/abi.h)
+The integration target is defuss-audio-processors 0.2.1 at commit `4a07a2c212946be8f8906093b37507db1f1e4794`; the peer range accepts every 0.x release from 0.1.1 (the target of release 0.1.0) on, since the processor ABI has not changed since 0.1.1; a host change that breaks it needs a new defuss-reverb release. Its public `defineProcessor(spec)` owns the offline loader, rack rings, worklet and patch-graph bridges. The standalone package imports that function in its DAP entry point and ships its own WASM. The independent graph entry and downloadable editor use their own loader. [Host tree](https://github.com/kyr0/defuss-audio-processors/tree/9ad8143bba87bdb033e47ea7d0be29d35771abcb) · [ABI header](https://github.com/kyr0/defuss-audio-processors/blob/9ad8143bba87bdb033e47ea7d0be29d35771abcb/wasm/abi.h)
 
 | Contract | Implementation |
 |---|---|
