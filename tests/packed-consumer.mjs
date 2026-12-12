@@ -9,7 +9,20 @@ import { createReverbNode } from 'defuss-reverb/graph';
 import { mountReverbEditor } from 'defuss-reverb/ui';
 import { Figures, bind, processor } from 'defuss-reverb/ui/effects/reverb';
 import { createEngine } from 'defuss-audio-processors';
+import { specs } from 'defuss-reverb/bank';
+import { getPreset as presetOf } from 'defuss-reverb/programs';
+import { midiEvent } from 'defuss-reverb/midi';
 const [input, output] = process.argv.slice(2);
+
+// The host-independent entries (docs/host-contract.md) and the modules they load import nothing of
+// defuss-audio-processors at run time, so a host can define its own processor from them.
+for (const name of ['bank', 'programs', 'midi', 'graph', 'kernel', 'rings']) {
+  const text = await readFile(new URL(`./node_modules/defuss-reverb/dist/${name}.js`, import.meta.url), 'utf8');
+  assert.ok(!/from\s*["']defuss-audio-processors/.test(text), `dist/${name}.js imports defuss-audio-processors`);
+}
+assert.deepEqual(midiEvent([0xc0, 3], 7), { frame: 7, param: 'preset', value: 3 });
+assert.equal(presetOf('Luminous Hall').wet, getPreset('Luminous Hall').wet);
+assert.ok(specs.some((p) => p.name === 'wet' && p.min === 0 && p.max === 1));
 
 function readWav(bytes) {
   const d = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);

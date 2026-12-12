@@ -1,10 +1,11 @@
 # DAP and MIDI
 
-The integration target is defuss-audio-processors 0.1.1 at commit `9ad8143bba87bdb033e47ea7d0be29d35771abcb`. Its public `defineProcessor(spec)` owns the offline loader, rack rings, worklet and patch-graph bridges. The standalone package imports that function in its DAP entry point and ships its own WASM. The independent graph entry and downloadable editor use their own loader. [Host tree](https://github.com/kyr0/defuss-audio-processors/tree/9ad8143bba87bdb033e47ea7d0be29d35771abcb) · [ABI header](https://github.com/kyr0/defuss-audio-processors/blob/9ad8143bba87bdb033e47ea7d0be29d35771abcb/wasm/abi.h)
+The integration target is defuss-audio-processors 0.2.1 at commit `4a07a2c212946be8f8906093b37507db1f1e4794`; the peer range also accepts 0.1.1, the target of release 0.1.0, whose processor ABI 0.2.1 keeps. Its public `defineProcessor(spec)` owns the offline loader, rack rings, worklet and patch-graph bridges. The standalone package imports that function in its DAP entry point and ships its own WASM. The independent graph entry and downloadable editor use their own loader. [Host tree](https://github.com/kyr0/defuss-audio-processors/tree/9ad8143bba87bdb033e47ea7d0be29d35771abcb) · [ABI header](https://github.com/kyr0/defuss-audio-processors/blob/9ad8143bba87bdb033e47ea7d0be29d35771abcb/wasm/abi.h)
 
 | Contract | Implementation |
 |---|---|
 | npm entry | `defuss-reverb` and `defuss-reverb/effects/reverb` expose `spec`, `load`, `render`, `live`, `reverb` and the default processor |
+| Host-independent entries | `defuss-reverb/bank` (`specs`, `presets` and the parameter types), `defuss-reverb/programs` (`getPreset`) and `defuss-reverb/midi` (`midiEvent` and the event helpers) import nothing from defuss-audio-processors at run time, so a host can build its own processor from `specs` and the Wasm URL of `defuss-reverb/graph` without a second copy of itself |
 | Compact rack entry | `defuss-reverb/ui/effects/reverb` exports `processor`, `Figures({id})`, `bind(root,set)`. The returned function accepts a parameter snapshot and also exposes `showAnalysis` and `dispose` |
 | Binary surface | The `dap_*` symbols in src/dsp/engine.cpp implement the upstream ABI. A fresh module instance owns one reverb. `WebAssembly.Module.imports()` returns an empty list |
 | Buffers | 256 frames per planar buffer, fixed addresses after initialization. `dap_process(offset,frames)` supports any valid subrange, including one sample |
