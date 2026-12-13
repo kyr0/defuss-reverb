@@ -2,7 +2,9 @@
 
 A standalone stereo reverb for defuss-audio-processors. It ships twelve algorithms, 67 named programs, 57 automatable parameters, scalar and SIMD128 WASM, a Web Audio node, a MIDI adapter and a reusable TSX editor.
 
-**Try it immediately.** Open `demo/defuss-reverb.html` in Chromium, press **Audition**, and switch between **Luminous Hall**, **Supersaw Cathedral** and **Sixteenth Snare Gate**. The file embeds its scripts, styles, worker and both DSP binaries. **Open audio file** auditions a local track. **Render** exports the selected source and its tail as a stereo 16-bit PCM WAV. For microphone or Web MIDI access, use the local server below and allow the relevant device. Microphone monitoring starts muted.
+**Curious how it sounds?** The [live demo on kyr0.github.io/defuss-reverb](https://kyr0.github.io/defuss-reverb/) runs the full editor in your browser, with two demo songs ready to play and nothing to install. **Luminous Hall**, **Supersaw Cathedral** and **Sixteenth Snare Gate** are good first stops.
+
+**Offline editor.** `demo/defuss-reverb.html` is the standalone editor in a single file that opens in Chromium; it embeds its scripts, styles, worker and both DSP binaries. **Audition** plays the selected source, **Open audio file** auditions a local track, and **Render** exports the selected source and its tail as a stereo 16-bit PCM WAV. For microphone or Web MIDI access, use the local server below and allow the relevant device. Microphone monitoring starts muted.
 
 ![The live defuss-reverb editor with Luminous Hall selected](docs/editor.png)
 
