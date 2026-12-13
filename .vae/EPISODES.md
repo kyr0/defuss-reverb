@@ -86,3 +86,8 @@ Wrap: EVERY lead becomes a test | .vae/VERIFY.py rule | one MEMORY line with BC,
 2026-12-12T02:58:54Z s=70446c65 FINDING src/dsp/engine.cpp:Voice::configure learn=none: code-path review; tests pass
 2026-12-12T02:58:54Z s=70446c65 FINDING docs/src/main.tsx microphone select learn=test: tests/docs.py drives the select, the toolbar button and checks the select follows
 2026-12-12T02:58:54Z s=70446c65 FINDING docs/src/main.tsx Infinite Space and Room card text learn=none: docs text
+2026-12-13T16:57:08Z s=c6a13188 FAIL lint,tests.unit,tests.e2e.1,coverage
+2026-12-13T16:58:46Z s=c6a13188 DONE fp=24a53b66f2a1 cov=75.0% paths=README.md,package.json
+2026-12-13T16:59:40Z s=c6a13188 DONE fp=74a757e439e7 cov=75.0% paths=README.md,package.json
+2026-12-13T17:01:46Z s=c6a13188 DONE fp=e111a67d2db9 cov=75.0% paths=README.md,bun.lock,docs/host-contract.md,package.json(+2)
+2026-12-13T17:01:46Z s=c6a13188 FINDING docs/host-contract.md:3 learn=none: one-time check of an external header; e2e already runs the packed consumer against the pinned host
