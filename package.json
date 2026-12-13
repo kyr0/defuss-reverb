@@ -1,6 +1,6 @@
 {
   "name": "defuss-reverb",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Algorithmic stereo reverbs that run in your browser: written in C++, compiled to WebAssembly and optimized using SIMD. Supports MIDI, live rendering, offline rendering, uses AudioWorklet and comes with a defuss UI.",
   "type": "module",
   "license": "MIT",

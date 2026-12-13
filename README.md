@@ -10,10 +10,10 @@ A standalone stereo reverb for defuss-audio-processors. It ships twelve algorith
 
 ## Install and run
 
-`bun pm pack` in the source tree produces the installable tarball `defuss-reverb-0.1.0.tgz`. Install it beside the host package, using the tarball's path:
+`bun pm pack` in the source tree produces the installable tarball `defuss-reverb-0.1.1.tgz`. Install it beside the host package, using the tarball's path:
 
 ```sh
-bun add defuss-audio-processors@0.1.1 ./defuss-reverb-0.1.0.tgz
+bun add defuss-audio-processors@0.1.1 ./defuss-reverb-0.1.1.tgz
 ```
 
 The checked-in WASM is ready to use; the JavaScript build needs Node 22.3+, Python 3.9+ and Bun 1.4.3, which manages the lockfile. `mise.toml` pins every tool, including Zig 0.14.1 for the optional DSP rebuild. The Makefile is the developer interface; `make` lists every target.
